@@ -101,3 +101,10 @@ The main focus of the project is combining movement control, obstacle avoidance,
 - Improve obstacle avoidance logic
 - Add path planning algorithms
 - Add a mobile or desktop control interface
+
+- ---
+
+## Contributors
+
+- [Abdullah Mohamed](https://github.com/AbdullahMo0409)
+- [Aly Ayman Aly Ismail](https://github.com/AlyAyman22)
