@@ -107,4 +107,4 @@ The main focus of the project is combining movement control, obstacle avoidance,
 ## Contributors
 
 - [Abdullah Mohamed](https://github.com/AbdullahMo0409)
-- [Aly Ayman Aly Ismail](https://github.com/AlyAyman22)
+- [Aly Ayman](https://github.com/AlyAyman22)
